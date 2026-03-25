@@ -1,0 +1,6 @@
+cd "C:\Users\Group Laptops\android-dev-toolkit"
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/YOUR_USERNAME/android-dev-toolkit.git
+git push -u origin main
